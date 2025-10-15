@@ -1,0 +1,82 @@
+/* ---------- Overall Layout ---------- */
+.home {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.home h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---------- Each Task ---------- */
+.task-list li {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #fff;
+  /* border: 1px solid #ddd; */
+  border-radius: 12px;
+  margin-bottom: 10px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.task-list li:hover {
+  background-color: #f1f1f1;
+}
+
+/* ---------- Circle (toggle indicator) ---------- */
+.circle {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #888;
+  border-radius: 50%;
+  margin-right: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.circle.checked {
+  background-color: #4caf50;
+  border-color: #4caf50;
+  box-shadow: 0 0 5px #4caf50;
+}
+
+/* ---------- Task text ---------- */
+.task-text {
+  flex-grow: 1;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+/* ---------- Completed tasks ---------- */
+.completed .task-text {
+  text-decoration: line-through;
+  color: gray;
+  opacity: 0.3;
+}
+
+/* ---------- No tasks message ---------- */
+.home p {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
